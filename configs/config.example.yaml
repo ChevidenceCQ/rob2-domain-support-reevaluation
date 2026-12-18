@@ -1,0 +1,19 @@
+dlru:
+  model: "gpt-4o-mini"
+  base_url: "https://api.openai.com/v1"
+  max_tokens: 3000
+
+judge:
+  model: "gpt-4o"
+  base_url: "https://api.openai.com/v1"
+  max_tokens: 3000
+
+runtime:
+  max_workers: 5
+  request_timeout_seconds: 120
+  max_retries: 3
+  rpm_limit: null
+
+paths:
+  input_csv: "./inputs/domain_support.csv"
+  output_dir: "./outputs"
